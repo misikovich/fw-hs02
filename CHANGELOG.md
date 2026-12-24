@@ -5,6 +5,8 @@ All notable changes of **HS-02 Modern UI** (on top of [MYMDO/IronOS-FNIRSI-HS-02
 ## [Unreleased]
 
 ### Fixed
+- The +/− buttons were inverted when the iron is held in the right hand: they now follow the screen orientation
+  (*Right*, *Left* or *Auto*). *System → +/− buttons* still reverses them on top of that.
 - *System → Invert colours*: the colour inversion setting was missing from the colour menu, so a value left on by an
   older firmware turned the whole screen into a negative and could only be switched off in the classic IronOS menu.
   It applies immediately, and *Factory reset* now also restores normal colours without a restart.
