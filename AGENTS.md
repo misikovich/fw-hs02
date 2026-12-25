@@ -115,8 +115,9 @@ pip install freetype-py
 python3 tools/hs02-ui-fonts/gen_modern_font.py
 ```
 
-Large digits are Inter with a dim edge colour for anti-aliasing. Small text sits on the pixel grid without edge pixels;
-difficult glyphs are hand-drawn in `tools/hs02-ui-fonts/small_glyphs.txt`. Every string needs English and Russian, and
+Large digits are Inter with a dim edge colour for anti-aliasing. Small text is Ark Pixel, a bitmap font, at its
+native 10 and 12 px. `tools/hs02-ui-fonts/small_glyphs.txt` holds hand-drawn glyphs: difficult Inter values and characters
+Ark Pixel lacks (add new ones there if the generator reports a missing glyph). Every string needs English and Russian, and
 both must fit. At run time *Auto* means Russian for RU/UK/BE builds and English otherwise.
 
 **Settings.** Append new `SettingsOptions` just before `SettingsOptionsLength` and add the matching row in

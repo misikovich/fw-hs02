@@ -4,6 +4,10 @@ All notable changes of **HS-02 Modern UI** (on top of [MYMDO/IronOS-FNIRSI-HS-02
 
 ## [Unreleased]
 
+### Changed
+- **New small font**: status, hints and menu now use Ark Pixel, a font drawn for low-resolution screens, instead of
+  Inter. Text is crisper and 15-20% narrower. The large digits stay in Inter.
+
 ## [1.2.0] — 2026-12-24
 
 ### Changed
