@@ -29,7 +29,7 @@ Compared with [yakory777/HS-02](https://github.com/yakory777/HS-02) v1.0.1:
 
 - **Faster start.** The home screen appears in about 0.25 s instead of 3.3 s (calculated from the start-up delays). The boot animation is gone.
 - **Roomier menu.** Four rows fit on the screen instead of three.
-- **Cleaner text.** Small letters have even strokes, and a few labels are shorter so they fit.
+- **Cleaner text.** Small text uses Ark Pixel, a font drawn for low-resolution screens, and a few labels are shorter so they fit.
 - **Invert colours** is now in the System menu, and Factory reset restores normal colours right away.
 - **Calmer start-up.** Buttons held while plugging in are ignored, and there are no false low-voltage or "No tip" alerts while the charger is still raising the voltage.
 - **Version** shows the actual release number.
@@ -150,6 +150,7 @@ Build instructions, code structure and technical details are in [`AGENTS.md`](AG
 - [**MYMDO/IronOS-FNIRSI-HS-02B**](https://github.com/MYMDO/IronOS-FNIRSI-HS-02B): HS-02B support ([original README](Documentation/upstream-fork/README.uk.md))
 - [**HS-02-kappes**](https://github.com/kappesrez-cyber/HS-02-kappes): the *Invert colours* menu item
 - [**Inter**](https://github.com/rsms/inter) typeface by Rasmus Andersson
+- [**Ark Pixel**](https://github.com/TakWolf/ark-pixel-font) pixel font by TakWolf
 
 ## License
 
